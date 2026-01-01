@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+language-tool-python
+spacy
+scikit-learn
+numpy
+textblob
+pydantic
